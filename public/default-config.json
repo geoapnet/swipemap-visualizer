@@ -1,0 +1,53 @@
+{
+    "preImageryLayer": {
+      "basemapURL": "http://localhost:8080/data/before_tiles/{z}/{x}/{y}.png",
+      "date": "Pre disaster imagery",
+      "attribution": "",
+      "bounds": [
+        [
+          30.984422629416905,
+          -8.189533251769491
+        ],
+        [
+          30.992103413288515,
+          -8.202100019689068
+        ]
+      ]
+    },
+    "postImageryLayer": {
+      "basemapURL": "http://localhost:8080/data/after_tiles/{z}/{x}/{y}.png",
+      "date": "Post disaster imagery",
+      "attribution": "",
+      "bounds": [
+        [
+          30.984422629416905,
+          -8.189533251769491
+        ],
+        [
+          30.992103413288515,
+          -8.202100019689068
+        ]
+      ]
+    },
+    "changeImageryLayer": {
+      "basemapURL": "http://localhost:8080/data/damage_tiles/{z}/{x}/{y}.png",
+      "bounds": [
+        [
+          30.984422629416905,
+          -8.189533251769491
+        ],
+        [
+          30.992103413288515,
+          -8.202100019689068
+        ]
+      ]
+    },
+    "center": [
+      29.4361069,
+      -9.9839386
+    ],
+    "initialZoom": 8,
+    "location": "Redmond, Washington",
+    "imageryAttribution": "<a href='https://planetarycomputer.microsoft.com/dataset/naip'>NAIP Imagery</a>",
+    "license": "Proprietary"
+  }
